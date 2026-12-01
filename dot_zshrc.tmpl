@@ -83,8 +83,6 @@ tempe () {
 ## Evals
 eval $(thefuck --alias)
 
-[ -s "/opt/homebrew/opt/nvm/nvm.sh" ] && \. "/opt/homebrew/opt/nvm/nvm.sh"  # This loads nvm
-
 ## Functions
 dockerinfo() {
     docker inspect $1 | jq '.[0].Config, .[0].Mounts'
@@ -105,6 +103,9 @@ eval "$(/home/linuxbrew/.linuxbrew/bin/brew shellenv)"
 {{ else if (eq .chezmoi.os "darwin") -}}
 eval "$(brew shellenv)"
 {{ end -}} 
+
+[ -s "/opt/homebrew/opt/nvm/nvm.sh" ] && \. "/opt/homebrew/opt/nvm/nvm.sh"  # This loads nvm
+
 batdiff() {
     git diff --name-only --relative --diff-filter=d | xargs cat --diff
 }

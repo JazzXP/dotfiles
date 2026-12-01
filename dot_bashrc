@@ -1,3 +1,4 @@
 eval "$(/home/linuxbrew/.linuxbrew/bin/brew shellenv)"
+[ -s "/opt/homebrew/opt/nvm/nvm.sh" ] && \. "/opt/homebrew/opt/nvm/nvm.sh" # This loads nvm
 unset NODE_OPTIONS
 . "$HOME/.cargo/env"

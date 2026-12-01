@@ -1,7 +1,11 @@
 return {
-  "baggiponte/rex-navigator.nvim",
+  "RicardoRyn/rex-navigator.nvim",
+  -- temp until fixed in main project
+  -- "baggiponte/rex-navigator.nvim",
   main = "rex-navigator",
   lazy = false,
+  -- temp until fixed in main project
+  commit = "e49612d",
   opts = {
     mappings = false,
   },
